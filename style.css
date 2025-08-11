@@ -1,0 +1,27 @@
+h1{
+    color:cyan;
+    background-color:rgb(123, 63, 213);
+    text-align: center;
+    text-decoration: blue underline;
+    text-transform: capitalize;
+    letter-spacing: 5px;
+    text-shadow: red 2px 2px 5px;
+    font-style: italic;
+    font-size: 40px;
+}
+
+body{
+    background-image: imgx;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+p{
+    text-align-last: justify;
+    text-transform: capitalize;
+    text-indent: 100px;
+    word-spacing: 5px;
+    color: magenta;
+    font-weight: bold;
+}
